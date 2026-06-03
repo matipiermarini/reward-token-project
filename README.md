@@ -215,8 +215,6 @@ pnpm hardhat verify --network sepolia REWARD_VAULT_ADDRESS REWARD_TOKEN_ADDRESS
 
 ## Direcciones Sepolia
 
-Seccion preparada para completar despues del deploy real.
-
 | Contrato | Direccion Sepolia | URL Etherscan |
 |---|---|---|
 | RewardToken | 0x8E1c03DAC48B55A27704f0c6Bd8802C52803FD44 | https://sepolia.etherscan.io/address/0x8E1c03DAC48B55A27704f0c6Bd8802C52803FD44#code |
