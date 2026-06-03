@@ -219,8 +219,8 @@ Seccion preparada para completar despues del deploy real.
 
 | Contrato | Direccion Sepolia | URL Etherscan |
 |---|---|---|
-| RewardToken | Pendiente | Pendiente |
-| RewardVault | Pendiente | Pendiente |
+| RewardToken | 0x8E1c03DAC48B55A27704f0c6Bd8802C52803FD44 | https://sepolia.etherscan.io/address/0x8E1c03DAC48B55A27704f0c6Bd8802C52803FD44#code |
+| RewardVault | 0xc4c8B6C382821a15867F99A5b501B21C9c353Abb | https://sepolia.etherscan.io/address/0xc4c8B6C382821a15867F99A5b501B21C9c353Abb#code |
 
 ## Comandos Utiles
 
