@@ -13,7 +13,7 @@ Esta separacion permite limitar la capacidad de mintear tokens a un unico contra
 
 ## Arquitectura
 
-```text
+```
 Usuario
   |
   | deposit() + ETH
